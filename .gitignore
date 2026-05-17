@@ -1,0 +1,23 @@
+# Next.js
+.next
+node_modules
+
+# Environment
+.env.local
+
+# Dev logs (all variants)
+.dev.log
+.dev.err.log
+.phase2-dev.log
+.phase2-dev.err.log
+dev-smoke.log
+dev-smoke.err.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

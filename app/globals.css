@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-base: #0a0a0f;
+  --bg-surface: #12121a;
+  --bg-surface2: #1a1a26;
+  --border: #2a2a3a;
+  --accent: #3B7DD8;
+  --accent-glow: #3B7DD820;
+  --danger: #E24B4A;
+  --success: #1D9E75;
+  --warning: #EF9F27;
+  --text-primary: #E8E8F0;
+  --text-muted: #6B6B80;
+}
+
+html {
+  min-height: 100%;
+  background: var(--bg-base);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 300;
+  letter-spacing: -0.04em;
+}
+
+p, span, div {
+  font-weight: 400;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  box-sizing: border-box;
+  border-color: var(--border);
+}
+
+::selection {
+  background: #3B7DD830;
+  color: #E8E8F0;
+}
+
+::-webkit-scrollbar { 
+  width: 4px; 
+}
+
+::-webkit-scrollbar-track { 
+  background: transparent; 
+}
+
+::-webkit-scrollbar-thumb { 
+  background: var(--border); 
+  border-radius: 2px; 
+}
+
+@layer utilities {
+  .panel-shell {
+    @apply rounded-[28px] border border-[var(--border)] bg-[var(--bg-surface2)] shadow-panel backdrop-blur-xl;
+  }
+
+  .glass-panel {
+    @apply rounded-[24px] border border-white/5 bg-black/20 backdrop-blur-2xl shadow-glass-panel;
+  }
+
+  .glass-card {
+    @apply rounded-[16px] border border-white/5 bg-black/10 backdrop-blur-lg shadow-glass-panel;
+  }
+}
+
+/* Animations */
+@keyframes ambient-breathe {
+  0%, 100% { background-position: 0% 0%, 100% 0%, 50% 50%; }
+  50% { background-position: 2% 1%, 99% 2%, 50% 52%; }
+}
+
+@keyframes pressure-pulse {
+  0%, 100% { box-shadow: 0 0 4px currentColor; }
+  50% { box-shadow: 0 0 12px currentColor; }
+}
+
+@keyframes dot-pulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.7; }
+}
