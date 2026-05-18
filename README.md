@@ -130,3 +130,41 @@ Install dependencies:
 
 ```bash
 npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Create `.env.local`:
+
+```env
+OPENAI_API_KEY=your_api_key_here
+```
+
+---
+
+## Production Build
+
+```bash
+npm run build
+```
+
+---
+
+## Future Directions
+
+- Voice-based interviews
+- Multi-agent interview panels
+- Recruiter analytics dashboards
+- AI-generated interview memory graphs
+- Real-time speech analysis
+- Advanced contradiction intelligence
+
+---
+
+## Author
+
+Built as a hackathon project focused on immersive AI interaction, adaptive behavioral simulation, and cinematic interview experiences.
